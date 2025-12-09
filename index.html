@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login • Instagram </title>
+
+  <!-- Importa o CSS externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page" aria-labelledby="title">
+    <section class="preview" aria-hidden="true">
+      <div class="phone-screen">
+        <div>
+          <div style="font-weight:700;margin-bottom:8px;">Feed de fotos — visualização</div>
+          <div style="font-size:12px;max-width:220px;line-height:1.25;color:#9a9a9a;">
+            Este é um modelo estático — aqui você veria a galeria de amigos.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div class="card" role="region" aria-label="Entrar no Instagram">
+        <h1 id="title" class="logo">Instagram</h1>
+
+        <p class="subtext">Entre para ver fotos e vídeos dos seus amigos.</p>
+
+        <form action="#" method="post" autocomplete="on" novalidate>
+          <input id="username" name="username" class="input" type="text"
+            placeholder="Telefone, nome de usuário ou e-mail" required>
+
+          <input id="password" name="password" class="input" type="password"
+            placeholder="Senha" required>
+
+          <button type="submit" class="btn-primary">Entrar</button>
+
+          <div class="divider"><span>ou</span></div>
+
+          <button type="button" class="btn-fb">
+            <svg width="14" height="14" viewBox="0 0 24 24">
+              <rect width="24" height="24" rx="2" fill="#385898"></rect>
+              <path d="M15.5 7.5h-1.6c-.5 0-.6.2-.6.6V9h2.2l-.3 2.1h-1.9V19h-2.3v-7.9H9.9V9h1.4V7.8C11.3 6 12.6 5 14.7 5c1.2 0 2.2.1 2.8.2v2.3z"
+                fill="#fff" />
+            </svg>
+            Entrar com Facebook
+          </button>
+
+          <a href="#" class="forgot">Esqueceu a senha?</a>
+        </form>
+      </div>
+
+      <div class="signup">
+        Não tem uma conta? <a href="#">Cadastre-se</a>
+      </div>
+
+      <div class="small-footer">
+        <div class="links">
+          <a href="#">Meta</a>
+          <a href="#">Ajuda</a>
+          <a href="#">Privacidade</a>
+          <a href="#">Termos</a>
+        </div>
+        <div style="margin-top:10px;">© 2025 InstaClone</div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

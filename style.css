@@ -1,0 +1,179 @@
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  background: #000;
+  color: #e5e5e5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+/* Layout principal */
+.page {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+/* Remove o preview do celular em telas pequenas */
+.preview {
+  display: none;
+}
+
+/* Card principal */
+.card {
+  width: 100%;
+  background: #111;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 26px 26px;
+  text-align: center;
+}
+
+/* Logo menor e otimizada para celular */
+.logo {
+  font-family: "Segoe Script", "Brush Script MT", cursive;
+  color: #fff;
+  font-size: 32px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+/* Texto de apoio */
+.subtext {
+  color: #b3b3b3;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+/* Formulário */
+form { display: grid; gap: 10px; }
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  background: #121212;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #e5e5e5;
+  font-size: 14px;
+}
+
+.input::placeholder {
+  color: #777;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #3897f0;
+  box-shadow: 0 0 0 2px rgba(56,151,240,0.25);
+}
+
+/* Botão Entrar */
+.btn-primary {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  background: #0095f6;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+/* Divisor */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #777;
+  font-size: 12px;
+  margin: 10px 0;
+}
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #333;
+}
+
+/* Botão Facebook */
+.btn-fb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 9px;
+  border: none;
+  background: none;
+  color: #1877f2;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.forgot {
+  margin-top: 4px;
+  color: #0095f6;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+/* Bloco cadastro */
+.signup {
+  margin-top: 12px;
+  width: 100%;
+  background: #111;
+  border: 1px solid #262626;
+  padding: 14px;
+  border-radius: 12px;
+  color: #e5e5e5;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signup a {
+  color: #0095f6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Rodapé */
+.small-footer {
+  text-align: center;
+  color: #777;
+  font-size: 11px;
+  margin-top: 18px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.links a {
+  color: #777;
+  text-decoration: none;
+  font-size: 11px;
+}
+
+/* Ultra compacto em telas MUITO pequenas */
+@media (max-width: 330px) {
+  .card { padding: 20px 18px; }
+  .logo { font-size: 28px; }
+  .input { font-size: 13px; padding: 9px; }
+  .btn-primary { font-size: 13px; padding: 9px; }
+  .btn-fb { font-size: 12px; }
+}
